@@ -14,7 +14,7 @@ Follow these steps:
 https://github.com
 
 ### **Step 2 — Click “Sign Up”**
-Use an email you check regularly.
+Use an email you check regularly. (Can use your Warlocks1507 email)
 
 ### **Step 3 — Choose a username**
 Use something professional. Examples:

@@ -1,6 +1,7 @@
 # 2026 Rebuilt Wiki
 
 - [Home](Home)
+  - [How To Guide](How-To-Guide)
 - **Programming**
   - [Programming Workflow Guide](Programming-Workflow-Guide)
   - Subsystem Documentation

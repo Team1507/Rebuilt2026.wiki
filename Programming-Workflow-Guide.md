@@ -1,4 +1,3 @@
-# **Programming Workflow Guide**
 This page explains how the programming team organizes tasks, assigns work, and tracks progress using a hybrid system of **Google Sheets** and **GitHub Projects**.
 
 ---

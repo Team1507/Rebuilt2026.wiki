@@ -1,4 +1,3 @@
-# MoveToPose() Tuning Guide  
 *A practical guide for tuning the autonomous pose‑driving command.*
 
 This page explains how the `MoveToPose()` command works and how to tune it so the robot moves smoothly, accurately, and consistently during autonomous routines.

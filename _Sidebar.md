@@ -5,7 +5,7 @@
 - **Programming**
   - [Programming Workflow Guide](Programming-Workflow-Guide)
   - Subsystem Documentation
-  - [
+  - [MoveToPose() Tuning Guide](MoveToPose()-Tuning-Guide)
   - [Autonomous Development](Autonomous)
 - **Mechanical**
   - Subsystem Overviews
